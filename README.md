@@ -1,18 +1,5 @@
 # Docker Multi-Container Application - Complete Guide
 
-## 📋 Table of Contents
-1. [Project Overview](#project-overview)
-2. [What is Docker?](#what-is-docker)
-3. [How Docker Works](#how-docker-works)
-4. [What is Docker Compose?](#what-is-docker-compose)
-5. [Project Architecture](#project-architecture)
-6. [Step-by-Step Implementation](#step-by-step-implementation)
-7. [Commands Reference](#commands-reference)
-8. [Expected Outputs](#expected-outputs)
-9. [Interview Questions & Answers](#interview-questions--answers)
-10. [Troubleshooting](#troubleshooting)
-
----
 
 ## 🎯 Project Overview
 
@@ -789,7 +776,7 @@ PING backend (172.18.0.2): 56 data bytes
 
 ---
 
-## 🎓 Interview Questions & Answers
+##  Questions & Answers
 
 ### Basic Docker Questions
 
@@ -1593,6 +1580,3 @@ Docker_/
 
 ---
 
-*Last Updated: February 13, 2026*  
-*Author: Your Name*  
-*Purpose: Docker Learning & Interview Preparation*
