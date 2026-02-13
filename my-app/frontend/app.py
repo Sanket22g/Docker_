@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-url="http://localhost:8000/square"
+url="http://backend:8000/square"
 
 def get_square(number):
     try:
@@ -25,3 +25,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+
+""""""
